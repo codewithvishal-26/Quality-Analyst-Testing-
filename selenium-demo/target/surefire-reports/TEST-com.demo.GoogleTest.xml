@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.demo.GoogleTest" time="19.312" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="24"/>
+    <property name="webdriver.chrome.driver" value="C:\Users\visha\.cache\selenium\chromedriver\win64\139.0.7258.68\chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\visha\OneDrive\Documents\selenium-demo\target\test-classes;C:\Users\visha\OneDrive\Documents\selenium-demo\target\classes;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-java\4.21.0\selenium-java-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-api\4.21.0\selenium-api-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.21.0\selenium-chrome-driver-4.21.0.jar;C:\Users\visha\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.21.0\selenium-chromium-driver-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-json\4.21.0\selenium-json-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.21.0\selenium-manager-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v123\4.21.0\selenium-devtools-v123-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v124\4.21.0\selenium-devtools-v124-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v125\4.21.0\selenium-devtools-v125-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.21.0\selenium-devtools-v85-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.21.0\selenium-edge-driver-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.21.0\selenium-firefox-driver-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-http\4.21.0\selenium-http-4.21.0.jar;C:\Users\visha\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.21.0\selenium-ie-driver-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.21.0\selenium-remote-driver-4.21.0.jar;C:\Users\visha\.m2\repository\com\google\guava\guava\33.2.0-jre\guava-33.2.0-jre.jar;C:\Users\visha\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\visha\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\visha\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\visha\.m2\repository\org\checkerframework\checker-qual\3.42.0\checker-qual-3.42.0.jar;C:\Users\visha\.m2\repository\com\google\errorprone\error_prone_annotations\2.26.1\error_prone_annotations-2.26.1.jar;C:\Users\visha\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-api\1.38.0\opentelemetry-api-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-context\1.38.0\opentelemetry-context-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.38.0\opentelemetry-exporter-logging-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.38.0\opentelemetry-sdk-common-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.38.0\opentelemetry-sdk-extension-autoconfigure-spi-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.38.0\opentelemetry-sdk-extension-autoconfigure-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.38.0-alpha\opentelemetry-api-incubator-1.38.0-alpha.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.38.0\opentelemetry-sdk-trace-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.38.0\opentelemetry-sdk-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.38.0\opentelemetry-sdk-metrics-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.38.0\opentelemetry-sdk-logs-1.38.0.jar;C:\Users\visha\.m2\repository\net\bytebuddy\byte-buddy\1.14.15\byte-buddy-1.14.15.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-os\4.21.0\selenium-os-4.21.0.jar;C:\Users\visha\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.21.0\selenium-safari-driver-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-support\4.21.0\selenium-support-4.21.0.jar;C:\Users\visha\.m2\repository\io\github\bonigarcia\webdrivermanager\5.8.0\webdrivermanager-5.8.0.jar;C:\Users\visha\.m2\repository\org\slf4j\slf4j-api\2.0.12\slf4j-api-2.0.12.jar;C:\Users\visha\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\visha\.m2\repository\com\github\docker-java\docker-java\3.3.6\docker-java-3.3.6.jar;C:\Users\visha\.m2\repository\com\github\docker-java\docker-java-core\3.3.6\docker-java-core-3.3.6.jar;C:\Users\visha\.m2\repository\com\github\docker-java\docker-java-api\3.3.6\docker-java-api-3.3.6.jar;C:\Users\visha\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\visha\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\visha\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\visha\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\visha\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\visha\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\visha\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\visha\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.6\docker-java-transport-httpclient5-3.3.6.jar;C:\Users\visha\.m2\repository\com\github\docker-java\docker-java-transport\3.3.6\docker-java-transport-3.3.6.jar;C:\Users\visha\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\visha\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\visha\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\visha\.m2\repository\org\apache\commons\commons-compress\1.26.1\commons-compress-1.26.1.jar;C:\Users\visha\.m2\repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;C:\Users\visha\.m2\repository\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;C:\Users\visha\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\visha\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\visha\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\visha\.m2\repository\org\testng\testng\7.9.0\testng-7.9.0.jar;C:\Users\visha\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\visha\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="24"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-24\bin"/>
+    <property name="sun.java.command" value="C:\Users\visha\AppData\Local\Temp\surefire10146478321198990819\surefirebooter-20250814112542025_3.jar C:\Users\visha\AppData\Local\Temp\surefire10146478321198990819 2025-08-14T11-25-41_779-jvmRun1 surefire-20250814112542025_1tmp surefire_0-20250814112542025_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="GoogleTest"/>
+    <property name="surefire.test.class.path" value="C:\Users\visha\OneDrive\Documents\selenium-demo\target\test-classes;C:\Users\visha\OneDrive\Documents\selenium-demo\target\classes;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-java\4.21.0\selenium-java-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-api\4.21.0\selenium-api-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.21.0\selenium-chrome-driver-4.21.0.jar;C:\Users\visha\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.21.0\selenium-chromium-driver-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-json\4.21.0\selenium-json-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.21.0\selenium-manager-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v123\4.21.0\selenium-devtools-v123-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v124\4.21.0\selenium-devtools-v124-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v125\4.21.0\selenium-devtools-v125-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.21.0\selenium-devtools-v85-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.21.0\selenium-edge-driver-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.21.0\selenium-firefox-driver-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-http\4.21.0\selenium-http-4.21.0.jar;C:\Users\visha\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.21.0\selenium-ie-driver-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.21.0\selenium-remote-driver-4.21.0.jar;C:\Users\visha\.m2\repository\com\google\guava\guava\33.2.0-jre\guava-33.2.0-jre.jar;C:\Users\visha\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\visha\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\visha\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\visha\.m2\repository\org\checkerframework\checker-qual\3.42.0\checker-qual-3.42.0.jar;C:\Users\visha\.m2\repository\com\google\errorprone\error_prone_annotations\2.26.1\error_prone_annotations-2.26.1.jar;C:\Users\visha\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-api\1.38.0\opentelemetry-api-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-context\1.38.0\opentelemetry-context-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.38.0\opentelemetry-exporter-logging-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.38.0\opentelemetry-sdk-common-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.38.0\opentelemetry-sdk-extension-autoconfigure-spi-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.38.0\opentelemetry-sdk-extension-autoconfigure-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.38.0-alpha\opentelemetry-api-incubator-1.38.0-alpha.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.38.0\opentelemetry-sdk-trace-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.38.0\opentelemetry-sdk-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.38.0\opentelemetry-sdk-metrics-1.38.0.jar;C:\Users\visha\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.38.0\opentelemetry-sdk-logs-1.38.0.jar;C:\Users\visha\.m2\repository\net\bytebuddy\byte-buddy\1.14.15\byte-buddy-1.14.15.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-os\4.21.0\selenium-os-4.21.0.jar;C:\Users\visha\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.21.0\selenium-safari-driver-4.21.0.jar;C:\Users\visha\.m2\repository\org\seleniumhq\selenium\selenium-support\4.21.0\selenium-support-4.21.0.jar;C:\Users\visha\.m2\repository\io\github\bonigarcia\webdrivermanager\5.8.0\webdrivermanager-5.8.0.jar;C:\Users\visha\.m2\repository\org\slf4j\slf4j-api\2.0.12\slf4j-api-2.0.12.jar;C:\Users\visha\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\visha\.m2\repository\com\github\docker-java\docker-java\3.3.6\docker-java-3.3.6.jar;C:\Users\visha\.m2\repository\com\github\docker-java\docker-java-core\3.3.6\docker-java-core-3.3.6.jar;C:\Users\visha\.m2\repository\com\github\docker-java\docker-java-api\3.3.6\docker-java-api-3.3.6.jar;C:\Users\visha\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\visha\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\visha\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\visha\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\visha\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\visha\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\visha\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\visha\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.6\docker-java-transport-httpclient5-3.3.6.jar;C:\Users\visha\.m2\repository\com\github\docker-java\docker-java-transport\3.3.6\docker-java-transport-3.3.6.jar;C:\Users\visha\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\visha\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\visha\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\visha\.m2\repository\org\apache\commons\commons-compress\1.26.1\commons-compress-1.26.1.jar;C:\Users\visha\.m2\repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;C:\Users\visha\.m2\repository\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;C:\Users\visha\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\visha\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\visha\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\visha\.m2\repository\org\testng\testng\7.9.0\testng-7.9.0.jar;C:\Users\visha\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\visha\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\visha"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-24"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\visha\OneDrive\Documents\selenium-demo"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\visha\AppData\Local\Temp\surefire10146478321198990819\surefirebooter-20250814112542025_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="24.0.2+12-54"/>
+    <property name="user.name" value="visha"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\visha\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\visha\AppData\Local\Temp\"/>
+    <property name="java.version" value="24.0.2"/>
+    <property name="user.dir" value="C:\Users\visha\OneDrive\Documents\selenium-demo"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\apache-maven-3.9.11-bin\apache-maven-3.9.11\bin;C:\Users\visha\AppData\Local\Microsoft\WindowsApps;C:\Users\visha\AppData\Local\Programs\Microsoft VS Code\bin;c:\Users\visha\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="24.0.2+12-54"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="68.0"/>
+  </properties>
+  <testcase name="openGoogle" classname="com.demo.GoogleTest" time="18.804">
+    <system-out><![CDATA[total links409
+Text:  | URL: https://www.flipkart.com/#
+Text:  | URL: https://www.flipkart.com/#
+Text:  | URL: https://www.flipkart.com/#
+Text: Login | URL: https://www.flipkart.com/account/login?ret=/
+Text:  | URL: https://www.flipkart.com/account/login?signup=true&ret=/
+Text:  | URL: https://www.flipkart.com/account/?rd=0&link=home_account
+Text:  | URL: https://www.flipkart.com/plus
+Text:  | URL: https://www.flipkart.com/account/orders?link=home_orders
+Text:  | URL: https://www.flipkart.com/wishlist?link=home_wishlist
+Text:  | URL: https://www.flipkart.com/account/rewards?link=home_rewards
+Text:  | URL: https://www.flipkart.com/the-gift-card-store?link=home_giftcard
+Text: Login | URL: https://www.flipkart.com/account/login?ret=/
+Text:  | URL: https://www.flipkart.com/login?ret=%2F
+Text:  | URL: https://www.flipkart.com/viewcart?marketplace=FLIPKART
+Text: Cart | URL: https://www.flipkart.com/viewcart?marketplace=FLIPKART
+Text:  | URL: https://seller.flipkart.com/sell-online/?utm_source=fkwebsite&utm_medium=websitedirect
+Text: Become a Seller | URL: https://seller.flipkart.com/sell-online/?utm_source=fkwebsite&utm_medium=websitedirect
+Text:  | URL: https://www.flipkart.com/#
+Text:  | URL: https://www.flipkart.com/communication-preferences/push?t=all
+Text:  | URL: https://www.flipkart.com/helpcentre
+Text:  | URL: https://advertising.flipkart.com/?otracker=ch_vn_advertise_header
+Text:  | URL: https://www.flipkart.com/mobile-apps?otracker=ch_vn_mobile_apps
+Text: Minutes | URL: https://www.flipkart.com/flipkart-minutes-store?marketplace=HYPERLOCAL&fm=neo%2Fmerchandising&iid=M_61e7e94e-4e1b-4a2d-80ca-ac61938168b0_1_VMDN1VE1AUK9_MC.FJDU5PVMTJQ7&otracker=hp_rich_navigation_1_1.navigationCard.RICH_NAVIGATION_Minutes_FJDU5PVMTJQ7&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_1_L0_view-all&cid=FJDU5PVMTJQ7
+Text: Top Offers | URL: https://www.flipkart.com/independence-day-sale-store?param=00644499010&fm=neo%2Fmerchandising&iid=M_61e7e94e-4e1b-4a2d-80ca-ac61938168b0_1_VMDN1VE1AUK9_MC.D7M05PTZUYRA&otracker=hp_rich_navigation_2_1.navigationCard.RICH_NAVIGATION_Top%2BOffers_D7M05PTZUYRA&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_2_L0_view-all&cid=D7M05PTZUYRA
+Text: Mobiles & Tablets | URL: https://www.flipkart.com/mobile-phones-store?param=4111&fm=neo%2Fmerchandising&iid=M_61e7e94e-4e1b-4a2d-80ca-ac61938168b0_1_VMDN1VE1AUK9_MC.BYIXDBQAWBHQ&otracker=hp_rich_navigation_3_1.navigationCard.RICH_NAVIGATION_Mobiles%2B%26%2BTablets_BYIXDBQAWBHQ&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_3_L0_view-all&cid=BYIXDBQAWBHQ
+Text: TVs & Appliances | URL: https://www.flipkart.com/tvs-and-appliances-new-clp-store?fm=neo%2Fmerchandising&iid=M_61e7e94e-4e1b-4a2d-80ca-ac61938168b0_1_VMDN1VE1AUK9_MC.8TVKUWT87M16&otracker=hp_rich_navigation_4_1.navigationCard.RICH_NAVIGATION_TVs%2B%26%2BAppliances_8TVKUWT87M16&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_4_L0_view-all&cid=8TVKUWT87M16
+Text: Electronics | URL: https://www.flipkart.com/electronics-freedom-sale-store?fm=neo%2Fmerchandising&iid=M_61e7e94e-4e1b-4a2d-80ca-ac61938168b0_1_VMDN1VE1AUK9_MC.KCBBC8GGWR9V&otracker=hp_rich_navigation_5_1.navigationCard.RICH_NAVIGATION_Electronics_KCBBC8GGWR9V&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_5_L0_view-all&cid=KCBBC8GGWR9V
+Text: Fashion | URL: https://www.flipkart.com/id-base-2025-at-store?fm=neo%2Fmerchandising&iid=M_61e7e94e-4e1b-4a2d-80ca-ac61938168b0_1_VMDN1VE1AUK9_MC.SPCD9CW12PGK&otracker=hp_rich_navigation_6_1.navigationCard.RICH_NAVIGATION_Fashion_SPCD9CW12PGK&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_6_L0_view-all&cid=SPCD9CW12PGK
+Text: Home & Kitchen | URL: https://www.flipkart.com/hnf-id-sale-dt-store?fm=neo%2Fmerchandising&iid=M_61e7e94e-4e1b-4a2d-80ca-ac61938168b0_1_VMDN1VE1AUK9_MC.IF1WVE47NIXO&otracker=hp_rich_navigation_7_1.navigationCard.RICH_NAVIGATION_Home%2B%26%2BKitchen_IF1WVE47NIXO&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_7_L0_view-all&cid=IF1WVE47NIXO
+Text: Beauty & toys | URL: https://www.flipkart.com/bgm-id25-at-store?fm=neo%2Fmerchandising&iid=M_61e7e94e-4e1b-4a2d-80ca-ac61938168b0_1_VMDN1VE1AUK9_MC.IDBXG009LUL2&otracker=hp_rich_navigation_8_1.navigationCard.RICH_NAVIGATION_Beauty%2B%26%2Btoys_IDBXG009LUL2&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_8_L0_view-all&cid=IDBXG009LUL2
+Text: Furniture | URL: https://www.flipkart.com/idsale-store?fm=neo%2Fmerchandising&iid=M_61e7e94e-4e1b-4a2d-80ca-ac61938168b0_1_VMDN1VE1AUK9_MC.DF4ISSCHXW05&otracker=hp_rich_navigation_9_1.navigationCard.RICH_NAVIGATION_Furniture_DF4ISSCHXW05&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_9_L0_view-all&cid=DF4ISSCHXW05
+Text: Flight Bookings | URL: https://www.flipkart.com/travel/flights?param=freedom-2025-booknow&fm=neo%2Fmerchandising&iid=M_61e7e94e-4e1b-4a2d-80ca-ac61938168b0_1_VMDN1VE1AUK9_MC.9ODHZCZ094O6&otracker=hp_rich_navigation_10_1.navigationCard.RICH_NAVIGATION_Flight%2BBookings_9ODHZCZ094O6&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_10_L0_view-all&cid=9ODHZCZ094O6
+Text: Grocery | URL: https://www.flipkart.com/grocery-supermart-store?marketplace=GROCERY&fm=neo%2Fmerchandising&iid=M_61e7e94e-4e1b-4a2d-80ca-ac61938168b0_1_VMDN1VE1AUK9_MC.4BYE6NISISOE&otracker=hp_rich_navigation_11_1.navigationCard.RICH_NAVIGATION_Grocery_4BYE6NISISOE&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_11_L0_view-all&cid=4BYE6NISISOE
+Text:  | URL: https://www.flipkart.com/realme-buds-wireless-3-30db-anc-360-degree-spatial-audio-upto-40-hours-playback-bluetooth-headset/p/itmc8a070ac36a2c?pid=MOBH4ZG3E9SB6WDQ
+Text:  | URL: https://www.flipkart.com/independence-day-sale-store?param=006444990020011
+Text:  | URL: https://www.flipkart.com/realme-buds-wireless-3-30db-anc-360-degree-spatial-audio-upto-40-hours-playback-bluetooth-headset/p/itmc8a070ac36a2c?pid=MOBHDFVTHDKNNW8Z
+Text:  | URL: https://www.flipkart.com/furniture/mattresses/pr?sid=wwe%2Crg9&marketplace=FLIPKART&p%5B%5D=facets.brand%255B%255D%3DWakefit&p%5B%5D=facets.brand%255B%255D%3DSleepwell&p%5B%5D=facets.brand%255B%255D%3DSleepyhead&p%5B%5D=facets.brand%255B%255D%3DKURLON&p%5B%5D=facets.brand%255B%255D%3Dduroflex&p%5B%5D=facets.brand%255B%255D%3DLivpure%2BSmart&p%5B%5D=facets.brand%255B%255D%3DSleepyCat&p%5B%5D=facets.brand%255B%255D%3DThe%2BSleep%2BCompany&p%5B%5D=facets.brand%255B%255D%3DCentuary&p%5B%5D=facets.brand%255B%255D%3DFLO&p%5B%5D=facets.brand%255B%255D%3DFlipkart%2BPerfect%2BHomes&p%5B%5D=facets.brand%255B%255D%3DSPRINGTEK&p%5B%5D=facets.brand%255B%255D%3DCOIRFIT&p%5B%5D=facets.brand%255B%255D%3DPEPS&p%5B%5D=facets.brand%255B%255D%3DNilkamal%2BSLEEP&p%5B%5D=facets.brand%255B%255D%3DSleepyHug&p%5B%5D=facets.brand%255B%255D%3DSLEEP%2BSPA&p%5B%5D=facets.brand%255B%255D%3DHypnos&p%5B%5D=facets.brand%255B%255D%3DUsha%2BShriram&p%5B%5D=facets.brand%255B%255D%3DDUROFEEL&p%5B%5D=facets.brand%255B%255D%3DWakeup%2BIndia&p%5B%5D=facets.brand%255B%255D%3DSLEEPSPA&p%5B%5D=facets.brand%255B%255D%3DRestolex&p%5B%5D=facets.brand%255B%255D%3DSPRINGFIT&p%5B%5D=facets.brand%255B%255D%3DDurfi&p%5B%5D=facets.brand%255B%255D%3DCARLTON%2BLONDON&p%5B%5D=facets.brand%255B%255D%3DGodrej%2BInterio&p%5B%5D=facets.brand%255B%255D%3DNeobest&p%5B%5D=facets.brand%255B%255D%3DLIVPURE&p%5B%5D=facets.brand%255B%255D%3DEmma&p%5B%5D=facets.price_range.from%3D5000&p%5B%5D=facets.price_range.to%3DMax&param=56375
+Text:  | URL: https://www.flipkart.com/realme-buds-wireless-3-30db-anc-360-degree-spatial-audio-upto-40-hours-playback-bluetooth-headset/p/itmc8a070ac36a2c?pid=MOBGYT2HEEYGMZFH
+Text:  | URL: https://www.flipkart.com/infinix-gt-30-5g-pulse-green-128-gb/p/itm208df1e1a220e?pid=MOBHDQFAY7XQDHNK
+Text:  | URL: https://www.flipkart.com/travel/flights?param=TravelDT-HPW-id-booknow
+Text:  | URL: https://www.flipkart.com/realme-buds-wireless-3-30db-anc-360-degree-spatial-audio-upto-40-hours-playback-bluetooth-headset/p/itmc8a070ac36a2c?pid=MOBH4ZG3E9SB6WDQ
+Text:  | URL: https://www.flipkart.com/independence-day-sale-store?param=006444990020011
+Text: Vivo T4x 5G
+From ₹13,499* | URL: https://www.flipkart.com/tyy/4io/~cs-05gjrlx66o/pr?sid=tyy%2C4io&collection-tab-name=vivo+T4x+5G&pageCriteria=default&param=33434&hpid=gsfFbrMrB_wgJTHdsFgx36p7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTEzLDQ5OSoiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJoZXJvUGlkIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6Imhlcm9QaWQiLCJpbmZlcmVuY2VUeXBlIjoiUElEIiwidmFsdWUiOiJNT0JIOUpVU1pGQk5WRFhNIiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fSwidGl0bGUiOnsibXVsdGlWYWx1ZWRBdHRyaWJ1dGUiOnsia2V5IjoidGl0bGUiLCJpbmZlcmVuY2VUeXBlIjoiVElUTEUiLCJ2YWx1ZXMiOlsiVml2byBUNHggIDVHIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fX19fQ%3D%3D
+Text: Motorola Edge 60 Fusion 5G
+From ₹20,999* | URL: https://www.flipkart.com/tyy/4io/~cs-moay4jbyje/pr?sid=tyy%2C4io&collection-tab-name=MOTOROLA+Edge+60+Fusion&pageCriteria=default&param=33434&hpid=7pVXHGgeJC2kIMsBIUyGn6p7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTIwLDk5OSoiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJoZXJvUGlkIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6Imhlcm9QaWQiLCJpbmZlcmVuY2VUeXBlIjoiUElEIiwidmFsdWUiOiJNT0JIOUFSRlBWTlU3UU5VIiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fSwidGl0bGUiOnsibXVsdGlWYWx1ZWRBdHRyaWJ1dGUiOnsia2V5IjoidGl0bGUiLCJpbmZlcmVuY2VUeXBlIjoiVElUTEUiLCJ2YWx1ZXMiOlsiTW90b3JvbGEgRWRnZSA2MCBGdXNpb24gNUciXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19fX19
+Text: Vivo T4 5G
+from 20499* | URL: https://www.flipkart.com/tyy/4io/~cs-rf79p8r2qo/pr?sid=tyy%2C4io&collection-tab-name=vivo+T4+5G&pageCriteria=default&param=33434&hpid=ZEx9jUCqjHYgQetRE2Edg6p7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJmcm9tIDIwNDk5KiJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sImhlcm9QaWQiOnsic2luZ2xlVmFsdWVBdHRyaWJ1dGUiOnsia2V5IjoiaGVyb1BpZCIsImluZmVyZW5jZVR5cGUiOiJQSUQiLCJ2YWx1ZSI6Ik1PQkhBVFhaUzNXTjhGWjIiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJWaXZvIFQ0IDVHIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fX19fQ%3D%3D
+Text: Oppo K13 5G
+from 16499* | URL: https://www.flipkart.com/tyy/4io/~cs-nsvsjs3cuw/pr?sid=tyy%2C4io&collection-tab-name=OPPO+K13+5G+&pageCriteria=default&param=4421&hpid=2Urt4QBaQBxAP0c45Ufm6Kp7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJmcm9tIDE2NDk5KiJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sImhlcm9QaWQiOnsic2luZ2xlVmFsdWVBdHRyaWJ1dGUiOnsia2V5IjoiaGVyb1BpZCIsImluZmVyZW5jZVR5cGUiOiJQSUQiLCJ2YWx1ZSI6Ik1PQkhCMzkyWVNRRUNaSkciLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJPcHBvIEsxMyA1RyJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX19fX0%3D
+Text: Motorola G85 5G
+from 14999* | URL: https://www.flipkart.com/tyy/4io/~cs-1dvrypehdl/pr?sid=tyy%2C4io&collection-tab-name=Motorola+G85+5G&pageCriteria=default&param=1786&hpid=IlibjhUNTBf_2w7lAfhhU6p7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJmcm9tIDE0OTk5KiJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sImhlcm9QaWQiOnsic2luZ2xlVmFsdWVBdHRyaWJ1dGUiOnsia2V5IjoiaGVyb1BpZCIsImluZmVyZW5jZVR5cGUiOiJQSUQiLCJ2YWx1ZSI6Ik1PQkhZOVBRTU5DTURWQ0QiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJNb3Rvcm9sYSBHODUgNUciXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19fX19
+Text: Galaxy S24 FE 5G
+From ₹34,999* | URL: https://www.flipkart.com/tyy/4io/~cs-ip47rc22db/pr?sid=tyy%2C4io&collection-tab-name=Samsung+Galaxy+S24+FE&pageCriteria=default&param=33434&hpid=GUywdRr3GhJVSra03kgxWKp7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTM0LDk5OSoiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJoZXJvUGlkIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6Imhlcm9QaWQiLCJpbmZlcmVuY2VUeXBlIjoiUElEIiwidmFsdWUiOiJNT0JINFpHMzNFQk5aS1M3IiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fSwidGl0bGUiOnsibXVsdGlWYWx1ZWRBdHRyaWJ1dGUiOnsia2V5IjoidGl0bGUiLCJpbmZlcmVuY2VUeXBlIjoiVElUTEUiLCJ2YWx1ZXMiOlsiR2FsYXh5IFMyNCBGRSA1RyJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX19fX0%3D
+Text:  | URL: https://www.flipkart.com/tyy/4io/~cs-5mtuzwnz7z/pr?sid=tyy%2C4io&collection-tab-name=vivo+T4+Lite+5G&pageCriteria=default&param=33434&hpid=7TCNiEpo3k_TQP15RonvL6p7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTksOTk5Il0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwiaGVyb1BpZCI6eyJzaW5nbGVWYWx1ZUF0dHJpYnV0ZSI6eyJrZXkiOiJoZXJvUGlkIiwiaW5mZXJlbmNlVHlwZSI6IlBJRCIsInZhbHVlIjoiTU9CSERZOUYyTktWRFNZRSIsInZhbHVlVHlwZSI6IlNJTkdMRV9WQUxVRUQifX0sInRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIlZpdm8gVDQgTGl0ZSA1RyJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX19fX0%3D
+Text:  | URL: https://www.flipkart.com/nothing-phone-3a-black-128-gb/p/itm49557c5a65f9c?pid=MOBH8G3P6UXPEFSZ&lid=LSTMOBH8G3P6UXPEFSZTYXBHZ&param=7412&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTIxLDk5OSoiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJOb3RoaW5nIFBob25lIDNhIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwiaGVyb1BpZCI6eyJzaW5nbGVWYWx1ZUF0dHJpYnV0ZSI6eyJrZXkiOiJoZXJvUGlkIiwiaW5mZXJlbmNlVHlwZSI6IlBJRCIsInZhbHVlIjoiTU9CSDhHM1A2VVhQRUZTWiIsInZhbHVlVHlwZSI6IlNJTkdMRV9WQUxVRUQifX19fX0%3D
+Text:  | URL: https://www.flipkart.com/0pm/~cs-g4dofq455u/pr?sid=0pm&collection-tab-name=Low+ASP+-+TWS+%2B+NB%2BHP&pageCriteria=BlueAndMall&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=RPLR4Z8486BO_AD
+Text: Pillows
+From ₹199 | URL: https://www.flipkart.com/home-furnishing/cushions-pillows/pillows/pr?sid=jra%2Ckzv%2C3bw&hpid=r8y8kNh8NORHBUR1u_FLCap7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTE5OSJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sImhlcm9QaWQiOnsic2luZ2xlVmFsdWVBdHRyaWJ1dGUiOnsia2V5IjoiaGVyb1BpZCIsImluZmVyZW5jZVR5cGUiOiJQSUQiLCJ2YWx1ZSI6IlBMV0hBSEtCQURKVURaWEIiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJQaWxsb3dzIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fX19fQ%3D%3D
+Text: Ceiling Lamp
+Min. 50% Off | URL: https://www.flipkart.com/jhg/~cs-29zk8dt6tg/pr?sid=jhg&collection-tab-name=Ceiling+Lamp&pageCriteria=default&hpid=Lyh1fIfuvXOUxy9Mg40iRap7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJNaW4uIDUwJSBPZmYiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJoZXJvUGlkIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6Imhlcm9QaWQiLCJpbmZlcmVuY2VUeXBlIjoiUElEIiwidmFsdWUiOiJDSUxFWENYS0hSS0FIWk05IiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fSwidGl0bGUiOnsibXVsdGlWYWx1ZWRBdHRyaWJ1dGUiOnsia2V5IjoidGl0bGUiLCJpbmZlcmVuY2VUeXBlIjoiVElUTEUiLCJ2YWx1ZXMiOlsiQ2VpbGluZyBMYW1wIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fX19fQ%3D%3D
+Text: Bedsheets
+From ₹189 | URL: https://www.flipkart.com/home-furnishing/bed-linen-blankets/bedsheets/pr?sid=jra%2Cknw%2Cqcw&p%5B%5D=facets.size%255B%255D%3DDouble&p%5B%5D=facets.size%255B%255D%3DKing&p%5B%5D=facets.size%255B%255D%3DQueen&p%5B%5D=facets.price_range.from%3D199&p%5B%5D=facets.price_range.to%3DMax&hpid=piiUO9itPA-a9W5zgKLMLKp7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTE4OSJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sImhlcm9QaWQiOnsic2luZ2xlVmFsdWVBdHRyaWJ1dGUiOnsia2V5IjoiaGVyb1BpZCIsImluZmVyZW5jZVR5cGUiOiJQSUQiLCJ2YWx1ZSI6IkJEU0g0SFQ1NFpEUVdaRlQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJCZWRzaGVldHMiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19fX19
+Text: Umbrellas
+Up to 85% Off | URL: https://www.flipkart.com/all/home-improvement/home-utilities-and-organizers/umbrellas/~cs-gp2ej9y10h/pr?sid=all%2Ch1m%2Ciee%2Ckjp&hpid=2DUC4sFXAosunixv__JP4ap7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJVcCB0byA4NSUgT2ZmIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwiaGVyb1BpZCI6eyJzaW5nbGVWYWx1ZUF0dHJpYnV0ZSI6eyJrZXkiOiJoZXJvUGlkIiwiaW5mZXJlbmNlVHlwZSI6IlBJRCIsInZhbHVlIjoiVU1CSFlGR0ZRNkZTSEdaQSIsInZhbHVlVHlwZSI6IlNJTkdMRV9WQUxVRUQifX0sInRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIlVtYnJlbGxhcyJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX19fX0%3D
+Text: Sofa Covers
+From ₹399 | URL: https://www.flipkart.com/home-furnishing/covers-protectors/sofa-and-chair-covers/pr?sid=jra%2Cixy%2Cuis&p%5B%5D=facets.price_range.from%3D599&p%5B%5D=facets.price_range.to%3DMax&p%5B%5D=facets.type%255B%255D%3DSofa&p%5B%5D=facets.brand%255B%255D%3DKUBER%2BINDUSTRIES&p%5B%5D=facets.brand%255B%255D%3DHOUSE%2BOF%2BQUIRK&p%5B%5D=facets.brand%255B%255D%3DHOKiPO&p%5B%5D=facets.brand%255B%255D%3DNendle&p%5B%5D=facets.brand%255B%255D%3DFlipkart%2BSmartBuy&p%5B%5D=facets.brand%255B%255D%3DCortina&hpid=nOot_RB4-2YZ3_EMCD2Siqp7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTM5OSJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sImhlcm9QaWQiOnsic2luZ2xlVmFsdWVBdHRyaWJ1dGUiOnsia2V5IjoiaGVyb1BpZCIsImluZmVyZW5jZVR5cGUiOiJQSUQiLCJ2YWx1ZSI6IlNMSUdNR1hYWVpLRTZFUkIiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJTb2ZhIENvdmVycyJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX19fX0%3D
+Text: Home Utilities
+Up to 85% Off | URL: https://www.flipkart.com/home-improvement/home-utilities-and-organizers/pr?sid=h1m%2Ciee&p%5B%5D=facets.rating%255B%255D%3D4%25E2%2598%2585%2B%2526%2Babove&p%5B%5D=facets.fulfilled_by%255B%255D%3DF-Assured&hpid=1YbDEFIaLv0u2UeZmxPO8ap7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJVcCB0byA4NSUgT2ZmIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwiaGVyb1BpZCI6eyJzaW5nbGVWYWx1ZUF0dHJpYnV0ZSI6eyJrZXkiOiJoZXJvUGlkIiwiaW5mZXJlbmNlVHlwZSI6IlBJRCIsInZhbHVlIjoiTElSSDVCNTU3RUdNOEZHWCIsInZhbHVlVHlwZSI6IlNJTkdMRV9WQUxVRUQifX0sInRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIkhvbWUgVXRpbGl0aWVzIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fX19fQ%3D%3D
+Text: Curtains
+From ₹199 | URL: https://www.flipkart.com/home-furnishing/curtains-accessories/curtains/pr?sid=jra%2Csl5%2C2va&p%5B%5D=facets.pack_of%255B%255D%3D2&p%5B%5D=facets.price_range.from%3D199&p%5B%5D=facets.price_range.to%3DMax&hpid=iPeEVc69rJ3JkSlMKOC4QKp7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTE5OSJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sImhlcm9QaWQiOnsic2luZ2xlVmFsdWVBdHRyaWJ1dGUiOnsia2V5IjoiaGVyb1BpZCIsImluZmVyZW5jZVR5cGUiOiJQSUQiLCJ2YWx1ZSI6IkNSTkdQQjdXTlNVN0dNQlkiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJDdXJ0YWlucyJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX19fX0%3D
+Text: Indoor Plants
+Up to 85% Off | URL: https://www.flipkart.com/all/home-improvement/lawn-and-gardening/plants-and-planters/plants-saplings/~cs-gp2ej9y10h/pr?sid=all%2Ch1m%2Cum7%2Csd1%2Ca6l&p%5B%5D=facets.suitable_location%255B%255D%3DIndoor&hpid=ACSOH_3ukyP-zMBIE414hKp7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJVcCB0byA4NSUgT2ZmIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwiaGVyb1BpZCI6eyJzaW5nbGVWYWx1ZUF0dHJpYnV0ZSI6eyJrZXkiOiJoZXJvUGlkIiwiaW5mZXJlbmNlVHlwZSI6IlBJRCIsInZhbHVlIjoiUFNHRzdBS1RRS0RHSENaVCIsInZhbHVlVHlwZSI6IlNJTkdMRV9WQUxVRUQifX0sInRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIkluZG9vciBQbGFudHMiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19fX19
+Text:  | URL: https://www.flipkart.com/mens-footwear/pr?sid=osp%2Ccil&p%5B%5D=facets.brand%255B%255D%3DRoadster&p%5B%5D=facets.brand%255B%255D%3DAEROPOSTALE&p%5B%5D=facets.brand%255B%255D%3DGlitchez&p%5B%5D=facets.brand%255B%255D%3DKILLER&p%5B%5D=facets.price_range.from%3DMin&p%5B%5D=facets.price_range.to%3D999&param=09808973739
+Text:  | URL: https://www.flipkart.com/clo/~cs-bvvdss83w5/pr?sid=clo&collection-tab-name=Women%27s+Ethnic+Wear&pageCriteria=default&p%5B%5D=facets.brand%255B%255D%3DDivastri&p%5B%5D=facets.brand%255B%255D%3DANOUK&p%5B%5D=facets.brand%255B%255D%3DSangria&p%5B%5D=facets.price_range.from%3DMin&p%5B%5D=facets.price_range.to%3D699&param=726387278387928392
+Text:  | URL: https://www.flipkart.com/clo/~cs-qfd0av0fs3/pr?sid=clo&collection-tab-name=Men%27s+Wear&pageCriteria=default&p%5B%5D=facets.discount_range_v1%255B%255D%3D70%2525%2Bor%2Bmore&p%5B%5D=facets.brand%255B%255D%3DHERE%2526NOW&p%5B%5D=facets.brand%255B%255D%3DMast%2B%2526%2BHarbour&p%5B%5D=facets.brand%255B%255D%3DPROVOGUE&param=74827439284202
+Text:  | URL: https://www.flipkart.com/bags-wallets-belts/luggage-travel/suitcases/pr?sid=reh%2Cplk%2Ctvv&p%5B%5D=facets.brand%255B%255D%3DMETRONAUT&p%5B%5D=facets.brand%255B%255D%3DKILLER&p%5B%5D=facets.brand%255B%255D%3DPROVOGUE&p%5B%5D=facets.discount_range_v1%255B%255D%3D70%2525%2Bor%2Bmore&param=874827382928
+Text: Brand Directory | URL: https://www.flipkart.com/brands
+Text: Independence Day Sale | URL: https://www.flipkart.com/independence-day-sale-store?otracker=undefined_footer
+Text: Ganesh Chaturthi Sale | URL: https://www.flipkart.com/ganesh-chaturthi-offers-store?otracker=undefined_footer
+Text: Onam Sale | URL: https://www.flipkart.com/onam-offers-store?otracker=undefined_footer
+Text: Aadi Sale | URL: https://www.flipkart.com/aadi-offers-store?otracker=undefined_footer
+Text: Infinix GT 30 5g+ | URL: https://www.flipkart.com/infinix-gt-30-5g-pulse-green-128-gb/p/itm208df1e1a220e?otracker=undefined_footer
+Text: Samsung Galaxy Z Flip7 5G | URL: https://www.flipkart.com/samsung-galaxy-z-flip7-5g-black-512-gb/p/itmc200512d5867d?otracker=undefined_footer
+Text: REDMI Note 14 SE 5G | URL: https://www.flipkart.com/redmi-note-14-se-5g-crimson-art-128-gb/p/itm10fbd7f3a50f1?otracker=undefined_footer
+Text: Nothing Phone 3 | URL: https://www.flipkart.com/nothing-phone-3-white-256-gb/p/itm0c32a18b0df8a?otracker=undefined_footer
+Text: vivo X200 Fe | URL: https://www.flipkart.com/vivo-x200-fe-amber-yellow-256-gb/p/itmbb40443b79937?otracker=undefined_footer
+Text: vivo X Fold 5 | URL: https://www.flipkart.com/vivo-x-fold5-titanium-gray-512-gb/p/itm7a261c3ce8590?otracker=undefined_footer
+Text: MOTOROLA Edge 60 5G | URL: https://www.flipkart.com/motorola-edge-60-5g-pantone-gibraltar-sea-256-gb/p/itmc7ab8f1263d42?otracker=undefined_footer
+Text: SAMSUNG Galaxy S25 Edge | URL: https://www.flipkart.com/samsung-galaxy-s25-edge-5g-titanium-silver-256-gb/p/itm58d92f4e3af14?otracker=undefined_footer
+Text: MOTOROLA Razr 60 | URL: https://www.flipkart.com/motorola-razr-60/p/itmbad80b506f2c8?otracker=undefined_footer
+Text: CMF Phone 2 Pro | URL: https://www.flipkart.com/cmf-nothing-phone-2-pro-5g-black-128-gb/p/itmf32457aeff519?otracker=undefined_footer
+Text: Google Pixel 9A | URL: https://www.flipkart.com/google-pixel-9a-obsidian-256-gb/p/itmf9d1fcfa566cf?otracker=undefined_footer
+Text: SAMSUNG F16 | URL: https://www.flipkart.com/samsung-galaxy-f16-5g-glam-green-128-gb/p/itm74165546d7c6c?otracker=undefined_footer
+Text: Mobile | URL: https://www.flipkart.com/mobile-phones-store?otracker=undefined_footer
+Text: POCO M7 | URL: https://www.flipkart.com/poco-m7-5g/p/itmf030852464eef?otracker=undefined_footer
+Text: Nothing Phone 3a | URL: https://www.flipkart.com/nothing-phone-3a-black-128-gb/p/itm49557c5a65f9c?otracker=undefined_footer
+Text: iPhone 16e | URL: https://www.flipkart.com/apple-iphone-16e-white-128-gb/p/itm7971f594b0906?otracker=undefined_footer
+Text: SAMSUNG Galaxy S25 Ultra | URL: https://www.flipkart.com/samsung-galaxy-s25-ultra-5g-titanium-silverblue-512-gb/p/itm2ce28bbf75993?otracker=undefined_footer
+Text: SAMSUNG Galaxy S25 Plus | URL: https://www.flipkart.com/samsung-galaxy-s25-plus-5g-silver-shadow-256-gb/p/itm8d76a9b476932?otracker=undefined_footer
+Text: SAMSUNG Galaxy S25 | URL: https://www.flipkart.com/samsung-galaxy-s25-5g-icyblue-256-gb/p/itm3c1e495903acc?otracker=undefined_footer
+Text: iPhone 16 | URL: https://www.flipkart.com/apple-iphone-16-white-128-gb/p/itm7c0281cd247be?otracker=undefined_footer
+Text: iPhone 16 Plus | URL: https://www.flipkart.com/apple-iphone-16-plus-teal-128-gb/p/itmfa939eebe8adf?otracker=undefined_footer
+Text: iPhone 16 Pro | URL: https://www.flipkart.com/apple-iphone-16-pro-white-titanium-128-gb/p/itm50f720fdcec51?otracker=undefined_footer
+Text: iPhone 16 Pro Max | URL: https://www.flipkart.com/apple-iphone-16-pro-max-black-titanium-256-gb/p/itm7e75db4f27bd5?otracker=undefined_footer
+Text: vivo V50 | URL: https://www.flipkart.com/vivo-v50-5g-rose-red-128-gb/p/itm12bbdca230795?otracker=undefined_footer
+Text: OPPO Reno13 Pro | URL: https://www.flipkart.com/oppo-reno13-pro-5g-graphite-grey-256-gb/p/itmd9520193f28ac?otracker=undefined_footer
+Text: POCO X7 | URL: https://www.flipkart.com/poco-x7-5g/p/itm638304f590e26?otracker=undefined_footer
+Text: realme 14 Pro Plus | URL: https://www.flipkart.com/realme-14-pro-5g-pearl-white-256-gb/p/itmb5105a70ea6a6?otracker=undefined_footer
+Text: REDMI Note 14 Pro+ 5G | URL: https://www.flipkart.com/redmi-note-14-pro-5g-spectre-blue-128-gb/p/itm7fa24a152cbc9?otracker=undefined_footer
+Text: OPPO Find X8 | URL: https://www.flipkart.com/oppo-find-x8-5g-space-black-512-gb/p/itm0e193d19d23ff?otracker=undefined_footer
+Text: Flipkart Exchange | URL: https://www.flipkart.com/exchange-store?otracker=undefined_footer
+Text: Sell Old Phone | URL: https://www.flipkart.com/reset-sell-store?otracker=undefined_footer
+Text: Nothing Phone 2a Plus | URL: https://www.flipkart.com/nothing-phone-2a-plus/p/itm0c99b11bfe22d?otracker=undefined_footer
+Text: CMF by Nothing Phone 1 | URL: https://www.flipkart.com/cmf-nothing-phone-1-5g/p/itm9bfa0dd29dbcb?otracker=undefined_footer
+Text: Infinix Note 40 Pro 5G | URL: https://www.flipkart.com/infinix-note-40-pro-5g-vintage-green-256-gb/p/itma7197f5eb7e85?otracker=undefined_footer
+Text: iPhone 15 | URL: https://www.flipkart.com/apple-iphone-15-black-128-gb/p/itm6ac6485515ae4?otracker=undefined_footer
+Text: Infinix Note 40 5G | URL: https://www.flipkart.com/infinix-note-40-5g/p/itm72c4c7b7d8834?otracker=undefined_footer
+Text: iPhone 15 Plus | URL: https://www.flipkart.com/apple-iphone-15-plus-blue-128-gb/p/itm4022c14383050?otracker=undefined_footer
+Text: Motorola g04s | URL: https://www.flipkart.com/motorola-g04s/p/itm6d82d81cfa8da?otracker=undefined_footer
+Text: Vivo x 100 | URL: https://www.flipkart.com/vivo-x100-asteroid-black-256-gb/p/itm60fe0113c39cb?otracker=undefined_footer
+Text: OnePlus Nord CE 3 Lite 5G | URL: https://www.flipkart.com/oneplus-nord-ce-3-lite-5g-pastel-lime-128-gb/p/itm2cd5a4e659035?otracker=undefined_footer
+Text: SAMSUNG Flip5 | URL: https://www.flipkart.com/samsung-galaxy-z-flip5-mint-256-gb/p/itm3038611e95123?otracker=undefined_footer
+Text: SAMSUNG Fold5 | URL: https://www.flipkart.com/samsung-galaxy-z-fold5-phantom-black-512-gb/p/itm4d14abce6dc2f?otracker=undefined_footer
+Text: Flipkart Axis Bank Super Elite Credit card | URL: https://www.flipkart.com/superelite-credit-card-store?otracker=undefined_footer
+Text: 5G Mobile Phones | URL: https://www.flipkart.com/5g-mobile-phones-store?otracker=undefined_footer
+Text: Moto Edge 40 | URL: https://www.flipkart.com/motorola-edge-40-jet-black-256-gb/p/itmbe5b18bf1f229?otracker=undefined_footer
+Text: Grievance Redressal | URL: https://www.flipkart.com/pages/grievance-redressal-mechanism?otracker=undefined_footer
+Text: Help Centre | URL: https://www.flipkart.com/helpcentre?otracker=undefined_footer
+Text: Track Orders | URL: https://www.flipkart.com/helpcentre/trackOrder/i/2?otracker=undefined_footer
+Text: Manage Orders | URL: https://www.flipkart.com/helpcentre/manageOrder/i/3?otracker=undefined_footer
+Text: Return Orders | URL: https://www.flipkart.com/helpcentre/returnOrder/i/4?otracker=undefined_footer
+Text: Gift Cards Store | URL: https://www.flipkart.com/the-gift-card-store?otracker=undefined_footer
+Text: Flipkart Axis Bank Credit Card | URL: https://www.flipkart.com/flipkart-axis-bank-credit-card-store?otracker=undefined_footer
+Text: MOBILES | URL: https://www.flipkart.com/mobiles
+Text: Infinix SMART 10 | URL: https://www.flipkart.com/infinix-smart-10/p/itm0bde9cee1963a?otracker=undefined_footer
+Text: OPPO Reno 14 Pro | URL: https://www.flipkart.com/oppo-reno14-pro-5g/p/itm17be6c392ab4c?otracker=undefined_footer
+Text: Motorola g64 5G | URL: https://www.flipkart.com/motorola-g64-5g-ambrosia-128-gb/p/itm6dfa6fef0e50a?otracker=undefined_footer
+Text: OPPO Reno 12 | URL: https://www.flipkart.com/oppo-reno-12-5g-astro-silver-256-gb/p/itmaa6baddef2662?otracker=undefined_footer
+Text: Motorola Edge 50 Fusion | URL: https://www.flipkart.com/motorola-edge-50-fusion/p/itm7d39b15599c7e?otracker=undefined_footer
+Text: REDMI 12 5G | URL: https://www.flipkart.com/redmi-12-5g-pastel-blue-128-gb/p/itm71f3d06ed5235?otracker=undefined_footer
+Text: REDMI Note 13 5G | URL: https://www.flipkart.com/redmi-note-13-5g-arctic-white-256-gb/p/itm82475e073eb2e?otracker=undefined_footer
+Text: Realme 12+ 5G | URL: https://www.flipkart.com/realme-12-5g-navigator-beige-128-gb/p/itmaf084e49c78e2?otracker=undefined_footer
+Text: POCO C65 | URL: https://www.flipkart.com/poco-c65-matte-black-128-gb/p/itm8ea3d87aa6c0c?otracker=undefined_footer
+Text: Motorola G84 | URL: https://www.flipkart.com/motorola-g84-5g-marshmallow-blue-256-gb/p/itm7807a599d2202?otracker=undefined_footer
+Text: Realme C53 | URL: https://www.flipkart.com/realme-c53-champion-gold-128-gb/p/itm5df90168ecd05?otracker=undefined_footer
+Text: Infinix Smart 8 | URL: https://www.flipkart.com/infinix-smart-8-rainbow-blue-64-gb/p/itmb5696a34ad441?otracker=undefined_footer
+Text: Samsung Galaxy S23 5G | URL: https://www.flipkart.com/samsung-galaxy-s23-5g-phantom-black-256-gb/p/itm347e695feffe7?otracker=undefined_footer
+Text: Samsung Galaxy S21 FE 5G Qualcomm | URL: https://www.flipkart.com/samsung-galaxy-s21-fe-5g-snapdragon-888-olive-256-gb/p/itmb3a0b1e650a0e?otracker=undefined_footer
+Text: vivo V30 | URL: https://www.flipkart.com/vivo-v30-5g-peacock-green-256-gb/p/itme3a94b78a025f?otracker=undefined_footer
+Text: Samsung Galaxy S24 5G | URL: https://www.flipkart.com/samsung-galaxy-s24-5g-amber-yellow-256-gb/p/itmebc700bb8d159?otracker=undefined_footer
+Text: Samsung Galaxy S24+ 5G | URL: https://www.flipkart.com/samsung-galaxy-s24-5g-cobalt-violet-512-gb/p/itmdbe5ac49590db?otracker=undefined_footer
+Text: SAMSUNG Galaxy S21 FE 5G | URL: https://www.flipkart.com/samsung-galaxy-s21-fe-5g-snapdragon-888-lavender-256-gb/p/itmb457a6d3826ee?pid=MOBGSXD7TV34MYXX&otracker=undefined_footer
+Text: Infinix HOT 30i | URL: https://www.flipkart.com/infinix-hot-30i-diamond-white-64-gb/p/itm8b42a43b35895?otracker=undefined_footer
+Text: Realme 10 Pro 5G | URL: https://www.flipkart.com/realme-10-pro-5g-dark-matter-128-gb/p/itm1e672d12a252e?otracker=undefined_footer
+Text: REDMI Note 12 Pro 5G | URL: https://www.flipkart.com/redmi-note-12-pro-5g-onyx-black-128-gb/p/itmbc9fd7adaa32a?otracker=undefined_footer
+Text: Motorola 5g Phone | URL: https://www.flipkart.com/q/motorola-5g-phone?otracker=undefined_footer
+Text: Realme 5g Smartphone | URL: https://www.flipkart.com/q/realme-5g-smartphone?otracker=undefined_footer
+Text: Apple 5g Phone | URL: https://www.flipkart.com/q/apple-5g-phone?otracker=undefined_footer
+Text: Iqoo 5g Phones | URL: https://www.flipkart.com/q/iqoo-5g-phones?otracker=undefined_footer
+Text: Oneplus 5g Phones | URL: https://www.flipkart.com/q/oneplus-5g-phones?otracker=undefined_footer
+Text: Vivo 5g Phones | URL: https://www.flipkart.com/q/vivo-5g-phones?otracker=undefined_footer
+Text: Oppo 5g Smart Phones | URL: https://www.flipkart.com/q/oppo-5g-smart-phones?otracker=undefined_footer
+Text: 4G Mobile | URL: https://www.flipkart.com/4g-mobile-phones-store?otracker=undefined_footer
+Text: Nokia Mobile | URL: https://www.flipkart.com/nokia-mobile-phones-store?otracker=undefined_footer
+Text: Samsung Mobile | URL: https://www.flipkart.com/samsung-mobile-store?otracker=undefined_footer
+Text: Oppo Mobile | URL: https://www.flipkart.com/oppo-mobile-phones-store?otracker=undefined_footer
+Text: Vivo Mobile | URL: https://www.flipkart.com/mobiles/vivo~brand/pr?sid=tyy,4io&otracker=undefined_footer
+Text: Apple Mobile | URL: https://www.flipkart.com/mobiles/apple~brand/pr?sid=tyy,4io&otracker=undefined_footer
+Text: CAMERA | URL: https://www.flipkart.com/cameras
+Text: GoPro Action Camera | URL: https://www.flipkart.com/gopro-hero-sports-action-camera/p/itmf3s4abpfgawhc?otracker=undefined_footer
+Text: Nikon Camera | URL: https://www.flipkart.com/cameras/nikon~brand/pr?sid=jek,p31&otracker=undefined_footer
+Text: Canon Camera | URL: https://www.flipkart.com/cameras/canon~brand/pr?sid=jek,p31&otracker=undefined_footer
+Text: Sony Camera | URL: https://www.flipkart.com/q/sony-cameras?otracker=undefined_footer
+Text: Canon DSLR | URL: https://www.flipkart.com/q/canon-dslr-cameras?otracker=undefined_footer
+Text: Nikon DSLR | URL: https://www.flipkart.com/cameras/dslr-mirrorless/nikon~brand/pr?sid=jek,p31,trv&otracker=undefined_footer
+Text: LAPTOPS | URL: https://www.flipkart.com/brands/laptops?sid=6bo,b5g
+Text: Asus ROG Ally | URL: https://www.flipkart.com/avita-liber-core-i7-10th-gen-16-gb-1-tb-ssd-windows-10-home-ns14a8inr671-pag-thin-light-laptop/p/itmbe8a49652ca6f?pid=COMGQKQ7GGNFR8N4&otracker=undefined_footer
+Text: MacBook Pro M2 | URL: https://www.flipkart.com/apple-2022-macbook-pro-m2-8-gb-256-gb-ssd-mac-os-monterey-mneh3hn-a/p/itmaea892f7dd66e?otracker=undefined_footer
+Text: Premium Laptop | URL: https://www.flipkart.com/q/premium-laptops?otracker=undefined_footer
+Text: ASUS ROG Strix SCAR 16 (2023) Core i9 13th Gen | URL: https://www.flipkart.com/asus-rog-strix-scar-16-2023-core-i9-13th-gen-32-gb-1-tb-ssd-windows-11-home-12-gb-graphics-nvidia-geforce-rtx-4080-g634jz-n4062ws-gaming-laptop/p/itma62818795454d?otracker=undefined_footer
+Text: ASUS ROG Zephyrus M16 (2023) Core i9 13th Gen | URL: https://www.flipkart.com/asus-rog-zephyrus-m16-2023-core-i9-13th-gen-32-gb-2-tb-ssd-windows-11-home-16-gb-graphics-nvidia-geforce-rtx-4090-gu604vy-nm058ws-gaming-laptop/p/itm7ad23e5445edf?otracker=undefined_footer
+Text: ASUS Zenbook 14 OLED (2022) | URL: https://www.flipkart.com/asus-zenbook-14-oled-2022-core-i5-12th-gen-16-gb-512-gb-ssd-windows-11-home-ux3402za-km531ws-thin-light-laptop/p/itm92e2e0518b654?otracker=undefined_footer
+Text: Realme Book Prime Core i5 11th Gen | URL: https://www.flipkart.com/realme-book-prime-core-i5-11th-gen-16-gb-512-gb-ssd-windows-11-home-cloudpro002-thin-light-laptop/p/itm7d1b1a9d3579b?otracker=undefined_footer
+Text: Microsoft Surface Go Pentium 128GB | URL: https://www.flipkart.com/microsoft-surface-go-pentium-gold-8-gb-128-gb-ssd-windows-10-home-s-mode-1824-2-1-laptop/p/itmfb6pyjzy9y8n4?otracker=undefined_footer
+Text: Apple Laptops | URL: https://www.flipkart.com/laptops/apple~brand/pr?sid=6bo,b5g&otracker=undefined_footer
+Text: Acer Laptops | URL: https://www.flipkart.com/laptops/acer~brand/pr?sid=6bo,b5g&otracker=undefined_footer
+Text: Lenovo Laptops | URL: https://www.flipkart.com/laptops/lenovo~brand/pr?sid=6bo,b5g&otracker=undefined_footer
+Text: Dell Laptops | URL: https://www.flipkart.com/laptops/dell~brand/pr?sid=6bo,b5g&otracker=undefined_footer
+Text: Asus Laptops | URL: https://www.flipkart.com/laptops/asus~brand/pr?sid=6bo,b5g&otracker=undefined_footer
+Text: HP Laptops | URL: https://www.flipkart.com/laptops/hp~brand/pr?sid=6bo,b5g&otracker=undefined_footer
+Text: Gaming Laptops | URL: https://www.flipkart.com/gaming-laptops-store?otracker=undefined_footer
+Text: 2 in 1 Laptops | URL: https://www.flipkart.com/laptops/~2-in-1-laptops/pr?sid=6bo,b5g&otracker=undefined_footer
+Text: Laptops | URL: https://www.flipkart.com/laptops-store?otracker=undefined_footer
+Text: Dell latest laptops 2022 | URL: https://www.flipkart.com/q/dell-latest-laptops-2022?otracker=undefined_footer
+Text: HP latest laptops 2022 | URL: https://www.flipkart.com/q/hp-latest-laptops-2022?otracker=undefined_footer
+Text: Infinix INBook Y1 Plus | URL: https://www.flipkart.com/infinix-inbook-y1-plus-intel-core-i3-10th-gen-8-gb-256-gb-ssd-windows-11-home-xl28-thin-light-laptop/p/itm6c066be25ddde?otracker=undefined_footer
+Text: SAMSUNG Galaxy Book3 | URL: https://www.flipkart.com/samsung-galaxy-book3-core-i7-13th-gen-16-gb-512-gb-ssd-windows-11-home-thin-light-laptop/p/itmf5efb3b1c35fa?otracker=undefined_footer
+Text: 12th Gen Intel Core Laptops | URL: https://www.flipkart.com/q/12th-gen-intel-core-laptops?otracker=undefined_footer
+Text: TVS | URL: https://www.flipkart.com/televisions
+Text: TV | URL: https://www.flipkart.com/television-store?otracker=undefined_footer
+Text: LG TV | URL: https://www.flipkart.com/televisions/lg~brand/pr?sid=ckf,czl&otracker=undefined_footer
+Text: Sony TV | URL: https://www.flipkart.com/televisions/sony~brand/pr?sid=ckf,czl&otracker=undefined_footer
+Text: Samsung TV | URL: https://www.flipkart.com/televisions/samsung~brand/pr?sid=ckf,czl&otracker=undefined_footer
+Text: TCL TV | URL: https://www.flipkart.com/televisions/tcl~brand/pr?sid=ckf,czl&otracker=undefined_footer
+Text: Mi TV | URL: https://www.flipkart.com/televisions/mi~brand/pr?sid=ckf,czl&otracker=undefined_footer
+Text: Panasonic TV | URL: https://www.flipkart.com/televisions/panasonic~brand/pr?sid=ckf,czl&otracker=undefined_footer
+Text: OnePlus TVs | URL: https://www.flipkart.com/televisions/oneplus~brand/pr?sid=ckf,czl&otracker=undefined_footer
+Text: Iffalcon Tv | URL: https://www.flipkart.com/televisions/iffalcon~brand/pr?sid=ckf,czl&otracker=undefined_footer
+Text: 32 Inch TV | URL: https://www.flipkart.com/q/32-inches-led-tv?otracker=undefined_footer
+Text: 40 Inch TV | URL: https://www.flipkart.com/q/40-inches-led-tv?otracker=undefined_footer
+Text: 43 Inch TV | URL: https://www.flipkart.com/q/43-inch-smart-tv?otracker=undefined_footer
+Text: 50 Inch TV | URL: https://www.flipkart.com/q/50-inches-led-tv?otracker=undefined_footer
+Text: 55 Inch TV | URL: https://www.flipkart.com/q/55-inches-led-tv?otracker=undefined_footer
+Text: 65 Inch TV | URL: https://www.flipkart.com/q/65-inch-led-tv?otracker=undefined_footer
+Text: 75 Inch TV | URL: https://www.flipkart.com/q/75-inch-tv?otracker=undefined_footer
+Text: LED TV | URL: https://www.flipkart.com/televisions/led~screen-type/pr?sid=ckf,czl&otracker=undefined_footer
+Text: OLED TV | URL: https://www.flipkart.com/televisions/~oled-tvs/pr?sid=ckf,czl&otracker=undefined_footer
+Text: QLED TV | URL: https://www.flipkart.com/q/qled-tv?otracker=undefined_footer
+Text: Television | URL: https://www.flipkart.com/television-store?otracker=undefined_footer
+Text: Washing Machines | URL: https://www.flipkart.com/washing-machines/pr?sid=j9e,abm,8qx&otracker=undefined_footer
+Text: Refrigerators | URL: https://www.flipkart.com/refrigerators/pr?sid=j9e,abm,hzg&otracker=undefined_footer
+Text: Air Conditioners | URL: https://www.flipkart.com/air-conditioners/pr?sid=j9e,abm,c54&otracker=undefined_footer
+Text: Coffee Machine | URL: https://www.flipkart.com/coffee-makers/pr?sid=j9e,m38,wqo&otracker=undefined_footer
+Text: Electric Cookers | URL: https://www.flipkart.com/electric-cookers/pr?sid=j9e,m38,9m9&otracker=undefined_footer
+Text: Electric Jug(Heater) / Travel Kettles | URL: https://www.flipkart.com/electric-jugheatertravel-kettles/pr?sid=j9e,m38,xrv&otracker=undefined_footer
+Text: Induction Cooktops | URL: https://www.flipkart.com/induction-cooktops/pr?sid=j9e,m38,575&otracker=undefined_footer
+Text: Inverters / stabilizer | URL: https://www.flipkart.com/inverters/pr?sid=j9e,abm,7no&otracker=undefined_footer
+Text: Irons / Iron Box | URL: https://www.flipkart.com/iron/pr?sid=j9e,abm,a0u&otracker=undefined_footer
+Text: Mixer Grinder Juicer | URL: https://www.flipkart.com/mixerjuicergrinders/pr?sid=j9e,m38,7ek&otracker=undefined_footer
+Text: Wet Grinders | URL: https://www.flipkart.com/wet-grinders/pr?sid=j9e,m38,htd&otracker=undefined_footer
+Text: French Press | URL: https://www.flipkart.com/q/french-press?otracker=undefined_footer
+Text: Milk/Coffee Frother | URL: https://www.flipkart.com/q/coffee-frother?otracker=undefined_footer
+Text: Chimneys | URL: https://www.flipkart.com/chimney/pr?sid=j9e,m38,tgz&otracker=undefined_footer
+Text: Microwave Ovens | URL: https://www.flipkart.com/microwave-ovens/pr?sid=j9e,m38,o49&otracker=undefined_footer
+Text: Vacuum Cleaners | URL: https://www.flipkart.com/vacuum-cleaners/pr?sid=j9e,abm,ul2&otracker=undefined_footer
+Text: Water Purifier | URL: https://www.flipkart.com/water-purifiers/pr?sid=j9e,abm,i45&otracker=undefined_footer
+Text: Fan | URL: https://www.flipkart.com/fans/pr?sid=j9e,abm,lbz&otracker=undefined_footer
+Text: CLOTHING | URL: https://www.flipkart.com/clothing
+Text: Sarees | URL: https://www.flipkart.com/sarees-store?otracker=undefined_footer
+Text: Men's Jeans | URL: https://www.flipkart.com/mens-jeans-store?otracker=undefined_footer
+Text: Green bridal lehenga | URL: https://www.flipkart.com/q/green-bridal-lehenga?otracker=undefined_footer
+Text: Tops | URL: https://www.flipkart.com/womens-tops/pr?sid=clo,ash,ohw,36j&otracker=undefined_footer
+Text: Apron for Doctors | URL: https://www.flipkart.com/q/apron-for-doctors?otracker=undefined_footer
+Text: Mens Footwear | URL: https://www.flipkart.com/mens-footwear/pr?sid=osp,cil&otracker=undefined_footer
+Text: Sunglasses | URL: https://www.flipkart.com/sunglasses/pr?sid=26x&otracker=undefined_footer
+Text: Bridal Blouse | URL: https://www.flipkart.com/q/bridal-blouse?otracker=undefined_footer
+Text: Half saree blouse designs | URL: https://www.flipkart.com/q/half-saree-blouse-designs?otracker=undefined_footer
+Text: Designer blouses | URL: https://www.flipkart.com/q/designer-blouses?otracker=undefined_footer
+Text: Women's Haldi Dress | URL: https://www.flipkart.com/q/haldi-outfit-for-women?otracker=undefined_footer
+Text: Women's Mehndi Dress | URL: https://www.flipkart.com/q/mehndi-outfit-women?otracker=undefined_footer
+Text: Lavender Saree | URL: https://www.flipkart.com/q/lavender-colour-saree?otracker=undefined_footer
+Text: Blouse designs | URL: https://www.flipkart.com/q/blouse-designs?otracker=undefined_footer
+Text: Shirts | URL: https://www.flipkart.com/mens-shirts/pr?sid=clo,ash,axc,mmk&otracker=undefined_footer
+Text: Cotton saree blouse designs | URL: https://www.flipkart.com/q/cotton-saree-blouse-designs?otracker=undefined_footer
+Text: Tshirts | URL: https://www.flipkart.com/mens-tshirts/pr?sid=clo,ash,ank,edy&otracker=undefined_footer
+Text: Dresses | URL: https://www.flipkart.com/womens-dresses/pr?sid=clo,odx,maj,jhy&otracker=undefined_footer
+Text: One pieces | URL: https://www.flipkart.com/q/one-pieces?otracker=undefined_footer
+Text: Groom wedding sherwani | URL: https://www.flipkart.com/q/groom-wedding-sherwani?otracker=undefined_footer
+Text: Designer Salwar Suits | URL: https://www.flipkart.com/q/designer-salwar-suits?otracker=undefined_footer
+Text: Bra | URL: https://www.flipkart.com/bras/pr?sid=clo,qfl,v5v,kzg&otracker=undefined_footer
+Text: Cotton simple blouse designs | URL: https://www.flipkart.com/q/cotton-simple-blouse-designs?otracker=undefined_footer
+Text: Banarasi saree blouse designs | URL: https://www.flipkart.com/q/banarasi-saree-blouse-designs?otracker=undefined_footer
+Text: Stylish blouse astin design | URL: https://www.flipkart.com/q/stylish-blouse-astin-design?otracker=undefined_footer
+Text: Track Pant | URL: https://www.flipkart.com/mens-track-pants/pr?sid=clo,vua,jlk,6ql&otracker=undefined_footer
+Text: Blouse neck designs | URL: https://www.flipkart.com/q/blouse-neck-designs?otracker=undefined_footer
+Text: Mens Kurta | URL: https://www.flipkart.com/q/kurta-for-men?otracker=undefined_footer
+Text: Party Dresses | URL: https://www.flipkart.com/womens-dresses/party~occasion/pr?sid=clo,odx,maj,jhy&otracker=undefined_footer
+Text: Palazzo Suits | URL: https://www.flipkart.com/womens-ethnic-sets/kurta-and-palazzo-set~type/pr?sid=clo,cfv,itg,tys&otracker=undefined_footer
+Text: Anarkali | URL: https://www.flipkart.com/q/anarkali?otracker=undefined_footer
+Text: Gowns | URL: https://www.flipkart.com/womens-gowns/pr?sid=clo,odx,od7,0xx&otracker=undefined_footer
+Text: Cut out dress | URL: https://www.flipkart.com/q/cut-out-dress?otracker=undefined_footer
+Text: Salwar Suits | URL: https://www.flipkart.com/q/salwar-suit?otracker=undefined_footer
+Text: Kurtis | URL: https://www.flipkart.com/womens-kurtas-kurtis/pr?sid=clo,cfv,cib,rkt&otracker=undefined_footer
+Text: Designer Sarees | URL: https://www.flipkart.com/q/designer-sarees?otracker=undefined_footer
+Text: Leggings | URL: https://www.flipkart.com/q/leggings?otracker=undefined_footer
+Text: Shorts | URL: https://www.flipkart.com/mens-shorts/pr?sid=clo,vua,e8g,kc7&otracker=undefined_footer
+Text: Georgette Sarees | URL: https://www.flipkart.com/q/georgette-sarees?otracker=undefined_footer
+Text: Ethnic Wear | URL: https://www.flipkart.com/q/ethnic-wear?otracker=undefined_footer
+Text: uppada pattu sarees | URL: https://www.flipkart.com/q/uppada-pattu-sarees?otracker=undefined_footer
+Text: Blouse back design | URL: https://www.flipkart.com/q/blouse-back-design?otracker=undefined_footer
+Text: Jodhpur pants | URL: https://www.flipkart.com/q/jodhpur-pants?otracker=undefined_footer
+Text: Adidas Shoes | URL: https://www.flipkart.com/mens-footwear/sports-shoes/adidas~brand/pr?sid=osp,cil,1cu&otracker=undefined_footer
+Text: Reebok Shoes | URL: https://www.flipkart.com/mens-footwear/reebok~brand/pr?sid=osp,cil&otracker=undefined_footer
+Text: Nike Shoes | URL: https://www.flipkart.com/mens-footwear/nike~brand/pr?sid=osp,cil&otracker=undefined_footer
+Text: Puma Shoes | URL: https://www.flipkart.com/mens-footwear/puma~brand/pr?sid=osp,cil&otracker=undefined_footer
+Text: Boots | URL: https://www.flipkart.com/mens-footwear/casual-shoes/boots~type/pr?sid=osp,cil,e1f&otracker=undefined_footer
+Text: Bata Shoes | URL: https://www.flipkart.com/q/bata-shoes?otracker=undefined_footer
+Text: Crocs | URL: https://www.flipkart.com/q/crocs?otracker=undefined_footer
+Text: Woodland Shoes | URL: https://www.flipkart.com/q/woodland-shoes?otracker=undefined_footer
+Text: Skechers Shoes | URL: https://www.flipkart.com/mens-footwear/skechers~brand/pr?sid=osp,cil&otracker=undefined_footer
+Text: Sneakers | URL: https://www.flipkart.com/mens-footwear/casual-shoes/sneakers~type/pr?sid=osp%2Ccil%2Ce1f&otracker=undefined_footer
+Text: Womens Boots | URL: https://www.flipkart.com/womens-footwear/boots/pr?sid=osp,iko,xgp&otracker=undefined_footer
+Text: Sports Shoes | URL: https://www.flipkart.com/mens-footwear/sports-shoes/pr?sid=osp%2Ccil%2C1cu&otracker=undefined_footer
+Text: Loafers | URL: https://www.flipkart.com/mens-footwear/casual-shoes/loafers~type/pr?sid=osp%2Ccil%2Ce1f&otracker=undefined_footer
+Text: Sandals | URL: https://www.flipkart.com/mens-footwear/sandals-floaters/pr?sid=osp%2Ccil%2Ce83&otracker=undefined_footer
+Text: Lotto Sports Shoes | URL: https://www.flipkart.com/mens-footwear/sports-shoes/lotto~brand/pr?sid=osp%2Ccil%2C1cu&otracker=undefined_footer
+Text: Casual Shoes | URL: https://www.flipkart.com/mens-footwear/casual-shoes/pr?sid=osp,cil,e1f&otracker=undefined_footer
+Text: Womens Skechers Shoes | URL: https://www.flipkart.com/womens-footwear/skechers~brand/pr?sid=osp,iko&otracker=undefined_footer
+Text: Asics Sports Shoes | URL: https://www.flipkart.com/mens-footwear/sports-shoes/asics~brand/pr?sid=osp%2Ccil%2C1cu&otracker=undefined_footer
+Text: Formal Shoes | URL: https://www.flipkart.com/mens-footwear/formal-shoes/pr?sid=osp,cil,ssb&otracker=undefined_footer
+Text: School Shoes | URL: https://www.flipkart.com/q/school-shoes?otracker=undefined_footer
+Text: GROCERIES | URL: https://www.flipkart.com/grocery-supermart-store?marketplace=GROCERY
+Text: PhonePe Grocery Voucher | URL: https://www.flipkart.com/redeem-flipkart-grocery-coupon-voucher-phonepe-store?marketplace=GROCERY&otracker=undefined_footer
+Text: Hand Wash | URL: https://www.flipkart.com/grocery/personal-baby-care/soaps-body-wash/hand-wash/pr?sid=73z%2Cnjl%2Csn6%2C6vr&marketplace=GROCERY&otracker=undefined_footer
+Text: Soap | URL: https://www.flipkart.com/grocery/personal-baby-care/soaps-body-wash/soaps/pr?sid=73z%2Cnjl%2Csn6%2Cr6y&marketplace=GROCERY&otracker=undefined_footer
+Text: Cashew Nuts | URL: https://www.flipkart.com/grocery/staples/dry-fruits-nuts-seeds/cashew-nuts/pr?sid=73z%2Cbpe%2Cdtp%2Cghn&marketplace=GROCERY&otracker=undefined_footer
+Text: Sunflower Oil | URL: https://www.flipkart.com/grocery/staples/ghee-oils/sunflower-oil/pr?sid=73z,bpe,4wu,4vo&marketplace=GROCERY&otracker=undefined_footer
+Text: Eggs | URL: https://www.flipkart.com/grocery/dairy-eggs/eggs/pr?sid=73z%2Cesa%2Chh7&marketplace=GROCERY&otracker=undefined_footer
+Text: Toilet Cleaner | URL: https://www.flipkart.com/grocery/household-care/floor-other-cleaners/toilet-cleaners/pr?sid=73z,cwl,u3c,ijq&marketplace=GROCERY&otracker=undefined_footer
+Text: Harpic Toilet Cleaner | URL: https://www.flipkart.com/grocery/household-care/floor-other-cleaners/toilet-cleaners/harpic~brand/pr?sid=73z%2Ccwl%2Cu3c%2Cijq&marketplace=GROCERY&otracker=undefined_footer
+Text: Dettol Soap | URL: https://www.flipkart.com/grocery/personal-baby-care/soaps-body-wash/soaps/dettol~brand/pr?sid=73z,njl,sn6,r6y&marketplace=GROCERY&otracker=undefined_footer
+Text: Mustard Oil | URL: https://www.flipkart.com/grocery/staples/ghee-oils/mustard-oil/pr?sid=73z%2Cbpe%2C4wu%2Ctmu&marketplace=GROCERY&otracker=undefined_footer
+Text: Biscuits | URL: https://www.flipkart.com/grocery/snacks-beverages/biscuits/pr?sid=73z%2Cujs%2Ceb9&marketplace=GROCERY&otracker=undefined_footer
+Text: Cheese | URL: https://www.flipkart.com/grocery/dairy-eggs/dairy/cheese/pr?sid=73z%2Cesa%2Cdt6%2C4ku&marketplace=GROCERY&otracker=undefined_footer
+Text: Patanjali Atta | URL: https://www.flipkart.com/grocery/staples/atta-flours/wheat-atta/patanjali~brand/pr?sid=73z%2Cbpe%2C9da%2C1fd&marketplace=GROCERY&otracker=undefined_footer
+Text: Fortune Oil | URL: https://www.flipkart.com/grocery/staples/ghee-oils/sunflower-oil/fortune~brand/pr?sid=73z,bpe,4wu,4vo&marketplace=GROCERY&otracker=undefined_footer
+Text: Aashirvaad Atta | URL: https://www.flipkart.com/grocery/staples/atta-flours/wheat-atta/aashirvaad~brand/pr?sid=73z%2Cbpe%2C9da%2C1fd&marketplace=GROCERY&otracker=undefined_footer
+Text: Tea | URL: https://www.flipkart.com/grocery/snacks-beverages/tea/pr?sid=73z%2Cujs%2Camr&marketplace=GROCERY&otracker=undefined_footer
+Text: BEST SELLING ON FLIPKART | URL: https://www.flipkart.com/
+Text: Headphones | URL: https://www.flipkart.com/headphones-store?otracker=undefined_footer
+Text: Best Gas Geyser | URL: https://www.flipkart.com/q/best-gas-geyser?otracker=undefined_footer
+Text: Kitchen Geyser | URL: https://www.flipkart.com/q/kitchen-geyser?otracker=undefined_footer
+Text: Nutri Blenders | URL: https://www.flipkart.com/q/nutri-blenders?otracker=undefined_footer
+Text: Portable Air Cooler | URL: https://www.flipkart.com/q/portable-air-cooler?otracker=undefined_footer
+Text: Best Air Cooler | URL: https://www.flipkart.com/q/best-air-cooler?otracker=undefined_footer
+Text: Bags | URL: https://www.flipkart.com/bags-online-store?otracker=undefined_footer
+Text: Hitachi Refrigerator 3 Door | URL: https://www.flipkart.com/q/hitachi-refrigerator-3-door?otracker=undefined_footer
+Text: Books | URL: https://www.flipkart.com/books-store?otracker=undefined_footer
+Text: Toys | URL: https://www.flipkart.com/toys-online-store?otracker=undefined_footer
+Text: Candles | URL: https://www.flipkart.com/home-decor/diyas-candles-holders/candles/pr?sid=arb,mvm,p0s&otracker=undefined_footer
+Text: Helmets | URL: https://www.flipkart.com/automotive/car-bike-accessories/helmets-riding-gear/helmets-locks/helmets/pr?sid=0hx,bwd,bgt,c0x,wnn&otracker=undefined_footer
+Text: Wall Clocks | URL: https://www.flipkart.com/home-decor/clocks/wall-clocks/pr?sid=arb,kjw,bm1&otracker=undefined_footer
+Text: Baby Food | URL: https://www.flipkart.com/baby-care/baby-food/pr?sid=kyh,arw&otracker=undefined_footer
+Text: Chocolates | URL: https://www.flipkart.com/food-nutrition/confectioneries-sweets/chocolates/pr?sid=7jv,iyp,s4n&otracker=undefined_footer
+Text: Cycles | URL: https://www.flipkart.com/sports/cycling/cycles/pr?sid=abc,ulv,ixt&otracker=undefined_footer
+Text: Calculators | URL: https://www.flipkart.com/pens-stationery/calculators/pr?sid=dgv,qtq&otracker=undefined_footer
+Text: Lipsticks | URL: https://www.flipkart.com/beauty-and-grooming/makeup/lips/lipstick/pr?sid=g9b,ffi,tv5,una&otracker=undefined_footer
+Text: Mask | URL: https://www.flipkart.com/health-care/home-medical-supplies/health-monitors/pollution-masks/pr?sid=hlc%2C20m%2Cled%2Cdew&otracker=undefined_footer
+Text: Vertiv UPS | URL: https://www.flipkart.com/laptop-accessories/ups/pr?sid=6bo%2Cai3%2Cpi1&otracker=undefined_footer
+Text: Fastrack Watches | URL: https://www.flipkart.com/watches/fastrack~brand/pr?sid=r18&otracker=undefined_footer
+Text: Wallets | URL: https://www.flipkart.com/bags-wallets-belts/wallets-clutches/wallets/pr?sid=reh%2Ccca%2Ch76&otracker=undefined_footer
+Text: Earrings | URL: https://www.flipkart.com/earrings/pr?sid=mcr,96v,k9d&otracker=undefined_footer
+Text: Gold Coins | URL: https://www.flipkart.com/jewellery/~gold-coins/pr?sid=mcr&otracker=undefined_footer
+Text: Realme Pad Mini | URL: https://www.flipkart.com/realme-pad-mini-3-gb-ram-32-rom-8-68-inch-4g-tablet-grey/p/itmdb6b41e4b36ef?otracker=undefined_footer
+Text: Handbags | URL: https://www.flipkart.com/handbags/pr?sid=reh,ihu,m08&otracker=undefined_footer
+Text: conekt SW2 Smartwatch | URL: https://www.flipkart.com/conekt-sw2-smartwatch/p/itmaa5781a80aec1?otracker=undefined_footer
+Text: Mivi DuoPods a350 | URL: https://www.flipkart.com/q/mivi-duopods-a350?otracker=undefined_footer
+Text: Speaker Cleaner | URL: https://www.flipkart.com/q/mobile-speaker-cleaner?otracker=undefined_footer
+Text: FURNITURE | URL: https://www.flipkart.com/furniture/pr?sid=wwe
+Text: Furniture | URL: https://www.flipkart.com/furniture-store?otracker=undefined_footer
+Text: Sofas | URL: https://www.flipkart.com/furniture/sofas/sofa-sets/pr?sid=wwe,c3z,r0c&otracker=undefined_footer
+Text: Beds | URL: https://www.flipkart.com/furniture/beds/pr?sid=wwe,7p7&otracker=undefined_footer
+Text: Dining sets | URL: https://www.flipkart.com/furniture/dining-tables-sets/pr?sid=wwe,ur9&otracker=undefined_footer
+Text: Wardrobes | URL: https://www.flipkart.com/furniture/wardrobes/pr?sid=wwe,fc3&otracker=undefined_footer
+Text: Mattresses | URL: https://www.flipkart.com/furniture/mattresses/pr?sid=wwe,rg9&otracker=undefined_footer
+Text: TV Units | URL: https://www.flipkart.com/furniture/tv-units-cabinets/pr?sid=wwe,243&otracker=undefined_footer
+Text: Tables | URL: https://www.flipkart.com/furniture/tables/pr?sid=wwe,ki7&otracker=undefined_footer
+Text: Chairs | URL: https://www.flipkart.com/furniture/chairs/pr?sid=wwe,y7b&otracker=undefined_footer
+Text: Shelves | URL: https://www.flipkart.com/furniture/shelves/pr?sid=wwe,vmc&otracker=undefined_footer
+Text: Bean Bags | URL: https://www.flipkart.com/furniture/bean-bags/pr?sid=wwe,4n6&otracker=undefined_footer
+Text: Office Chairs | URL: https://www.flipkart.com/furniture/chairs/office-study-chairs/pr?sid=wwe,y7b,foc&otracker=undefined_footer
+Text: Computer Table | URL: https://www.flipkart.com/q/computer-tables?otracker=undefined_footer
+Text: Office Tables | URL: https://www.flipkart.com/furniture/tables/office-study-table/pr?sid=wwe,ki7,l1t&otracker=undefined_footer
+Text: Red Sofa | URL: https://www.flipkart.com/furniture/sofas/sofa-sets/red~primary-color/pr?sid=wwe,c3z,r0c&otracker=undefined_footer
+Text: Wakefit Beds | URL: https://www.flipkart.com/furniture/beds/beds/wakefit~brand/pr?sid=wwe,7p7,4yf&otracker=undefined_footer
+Text: White Sofa | URL: https://www.flipkart.com/furniture/sofas/sofa-sets/white~primary-color/pr?sid=wwe,c3z,r0c&otracker=undefined_footer
+Text: Wakefit Mattress | URL: https://www.flipkart.com/furniture/mattresses/wakefit~brand/pr?sid=wwe%2Crg9&otracker=undefined_footer
+Text: Green Sofa | URL: https://www.flipkart.com/furniture/sofas/sofa-sets/green~primary-color/pr?sid=wwe,c3z,r0c&otracker=undefined_footer
+Text: Black Sofa | URL: https://www.flipkart.com/furniture/sofas/sofa-sets/black~primary-color/pr?sid=wwe,c3z,r0c&otracker=undefined_footer
+Text: Brown Sofa | URL: https://www.flipkart.com/furniture/sofas/sofa-sets/brown~primary-color/pr?sid=wwe,c3z,r0c&otracker=undefined_footer
+Text: Car Accessories | URL: https://www.flipkart.com/car-accessories-at-store?otracker=undefined_footer
+Text: Bike Accessories | URL: https://www.flipkart.com/bike-accessories-at-store?otracker=undefined_footer
+Text: Car Dashcams | URL: https://www.flipkart.com/automotive-accessories/vehicle-safety-security-and-guards/vehicle-parking-security-and-navigation/car-security-cameras/pr?sid=1mt,kiq,t8u,w2o&otracker=undefined_footer
+Text: Vehicle Battery | URL: https://www.flipkart.com/automotive-accessories/spares-tools-and-maintenance-service-parts/vehicle-battery-and-jumper/vehicle-batteries/pr?sid=1mt,m2b,dnc,8tu&otracker=undefined_footer
+Text: Engine Oil | URL: https://www.flipkart.com/automotive-accessories/oils-and-lubricants/engine-oil/pr?sid=1mt,0mi,p2g&otracker=undefined_footer
+Text: Car Air Fresheners | URL: https://www.flipkart.com/automotive-accessories/car-air-purifiers-and-air-fresheners/pr?sid=1mt,bpx&otracker=undefined_footer
+Text: Shampoo | URL: https://www.flipkart.com/beauty-and-grooming/hair-care-and-accessory/hair-care/shampoo/pr?sid=g9b,lcf,qqm,t36&otracker=undefined_footer
+Text: Whey Protein | URL: https://www.flipkart.com/health-care/health-supplements/protein-supplement/whey-protein~type/pr?sid=hlc,etg,1rx&otracker=undefined_footer
+Text: Homeopathy | URL: https://www.flipkart.com/health-care/home-medicines/general-wellness/homeopathy/pr?sid=hlc,ah4,iav,raa&otracker=undefined_footer
+Text: Cricket | URL: https://www.flipkart.com/sports/cricket/pr?sid=abc,5lf&otracker=undefined_footer
+Text: Cycles | URL: https://www.flipkart.com/sports/cycling/cycles/pr?sid=abc,ulv,ixt&otracker=undefined_footer
+Text: Footballs | URL: https://www.flipkart.com/sports/football/footballs/pr?sid=abc,gxg,eha&otracker=undefined_footer
+Text: Treadmills | URL: https://www.flipkart.com/exercise-fitness/fitness-equipment/treadmills/pr?sid=qoc,amf,oyq&otracker=undefined_footer
+Text: Fitness Accessories | URL: https://www.flipkart.com/exercise-fitness/fitness-accessories/pr?sid=qoc,acb&otracker=undefined_footer
+Text: Online Guitar | URL: https://www.flipkart.com/q/online-guitar?otracker=undefined_footer
+Text: Books Store | URL: https://www.flipkart.com/books-store?otracker=undefined_footer
+Text: Musical Instrument Store | URL: https://www.flipkart.com/musical-instruments-store?otracker=undefined_footer
+Text: Energy Drinks | URL: https://www.flipkart.com/health-care/health-supplements/energy-drinks/pr?sid=hlc,etg,2yn&otracker=undefined_footer
+Text: Toys | URL: https://www.flipkart.com/toys-online-store?otracker=undefined_footer
+Text: Milk Drink Mixes | URL: https://www.flipkart.com/health-care/health-supplements/milk-drink-mixes/pr?sid=hlc,etg,sxm&otracker=undefined_footer
+Text: Protein Supplements | URL: https://www.flipkart.com/health-care/health-supplements/protein-supplement/pr?sid=hlc,etg,1rx&otracker=undefined_footer
+Text: Purchases.oni@flipkart.com | URL: mailto:Purchases.oni@flipkart.com
+Text: Contact Us | URL: https://www.flipkart.com/helpcentre?otracker=footer_navlinks
+Text: About Us | URL: https://corporate.flipkart.net/corporate-home
+Text: Careers | URL: https://www.flipkartcareers.com/?otracker=footer_navlinks
+Text: Flipkart Stories | URL: http://stories.flipkart.com/?otracker=footer_navlinks
+Text: Press | URL: http://stories.flipkart.com/category/top-stories/news/
+Text: Corporate Information | URL: https://www.flipkart.com/corporate-information
+Text: Myntra | URL: https://www.myntra.com/
+Text: Cleartrip | URL: https://www.cleartrip.com/
+Text: Shopsy | URL: https://www.shopsy.in/
+Text: Payments | URL: https://www.flipkart.com/pages/payments
+Text: Shipping | URL: https://www.flipkart.com/pages/shipping
+Text: Cancellation & Returns | URL: https://www.flipkart.com/helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG
+Text: FAQ | URL: https://www.flipkart.com/helpcentre?catalog=55c9c8e2b0000023002c1702&view=CATALOG
+Text: Cancellation & Returns | URL: https://www.flipkart.com/pages/returnpolicy?otracker=footer_navlinks
+Text: Terms Of Use | URL: https://www.flipkart.com/pages/terms?otracker=footer_navlinks
+Text: Security | URL: https://www.flipkart.com/pages/paymentsecurity?otracker=footer_navlinks
+Text: Privacy | URL: https://www.flipkart.com/pages/privacypolicy?otracker=footer_navlinks
+Text: Sitemap | URL: https://www.flipkart.com/sitemap?otracker=footer_navlinks
+Text: Grievance Redressal | URL: https://www.flipkart.com/pages/grievance-redressal-mechanism?otracker=footer_navlinks
+Text: EPR Compliance | URL: https://www.flipkart.com/pages/ewaste-compliance-tnc?otracker=footer_navlinks
+Text:  | URL: https://www.facebook.com/flipkart
+Text:  | URL: https://www.twitter.com/flipkart
+Text:  | URL: https://www.youtube.com/flipkart
+Text:  | URL: https://www.instagram.com/flipkart
+Text: 044-45614700 | URL: tel:044-45614700
+Text: 044-67415800 | URL: tel:044-67415800
+Text: Become a Seller | URL: https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect
+Text: Advertise | URL: https://brands.flipkart.com/
+Text: Gift Cards | URL: https://www.flipkart.com/the-gift-card-store?otracker=footer_navlinks
+Text: Help Center | URL: https://www.flipkart.com/helpcentre?otracker=footer_navlinks
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Aug 14, 2025 11:25:46 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 139
+Aug 14, 2025 11:25:46 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 139.0.7258.67. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>
